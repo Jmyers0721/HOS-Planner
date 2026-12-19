@@ -7,7 +7,7 @@
   --field:#fff;--field-line:#9fb0c1;--sub:#f2f7fd;
   --shadow:0 1px 2px rgba(15,28,42,.06),0 6px 18px rgba(15,28,42,.07);
   --r:16px;
-  --c-drive:#0b5cad;--c-work:#d97706;--c-break:#0d9488;--c-rest:#5b5bd6;--c-wait:#64748b;
+  --c-drive:#0b5cad;--c-work:#d97706;--c-break:#0d9488;--c-rest:#c026d3;--c-wait:#64748b;
 }
 @media (prefers-color-scheme:dark){
   :root{
@@ -18,7 +18,7 @@
     --warn:#f2b84b;--warn-bg:#352a0f;--warn-line:#7c5f1c;
     --field:#0f1a27;--field-line:#46607a;--sub:#18283a;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.35);
-    --c-drive:#3b8ee8;--c-work:#e59a24;--c-break:#2dd4bf;--c-rest:#818cf8;--c-wait:#94a3b8;
+    --c-drive:#3b8ee8;--c-work:#e59a24;--c-break:#2dd4bf;--c-rest:#e879f9;--c-wait:#94a3b8;
   }
 }
 *{box-sizing:border-box}
@@ -218,3 +218,9 @@ textarea{font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}
   .clock-bars{grid-template-columns:1fr}
   .clocks-grid{grid-template-columns:1fr}
 }
+
+/* How to read results (About tab) */
+.howto dt{font-weight:750;margin-top:.8em}
+.howto dd{margin:.15em 0 0;color:var(--mut);font-size:.95rem}
+.howto h4{margin:1.1em 0 .2em;font-size:.95rem}
+.howto .tl-legend{border-top:0;margin-top:.3em;padding-top:0}
